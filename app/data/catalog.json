@@ -1,0 +1,234 @@
+{
+  "store": {
+    "name": "Ateliê da Música",
+    "tagline": "Guitar Shop & Oficina Especializada",
+    "since": "2011",
+    "whatsappNumber": "5591985535591",
+    "instagramHandle": "@ateliedamusicaa",
+    "shippingNote": "* O valor do frete será calculado e confirmado diretamente com nossa equipe pelo WhatsApp."
+  },
+  "categories": [
+    {
+      "slug": "guitarras",
+      "label": "Guitarras",
+      "description": "Modelos selecionados, regulados e prontos para o palco ou estúdio."
+    },
+    {
+      "slug": "violoes-aco",
+      "label": "Violões Aço",
+      "description": "Projeção, timbre brilhante e conforto tocabilidade."
+    },
+    {
+      "slug": "violoes-nylon",
+      "label": "Violões Nylon",
+      "description": "Sonoridade clássica e quente para MPB, bossa e erudito."
+    },
+    {
+      "slug": "baixos",
+      "label": "Baixos",
+      "description": "Graves definidos e construção sólida em 4 e 5 cordas."
+    },
+    {
+      "slug": "seminovos",
+      "label": "Seminovos",
+      "description": "Instrumentos revisados pela nossa oficina com procedência garantida."
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-001",
+      "slug": "guitarra-stratocaster-sunburst-sss",
+      "name": "Guitarra Stratocaster Classic Sunburst",
+      "brand": "Tagima",
+      "category": "guitarras",
+      "condition": "Novo",
+      "inStock": true,
+      "featured": false,
+      "price": 1690.00,
+      "discountPercentage": 15,
+      "shortDescription": "Corpo em alder, escala em maple e 3 captadores single coil Alnico.",
+      "description": "Clássica configuração SSS com timbre estalado e versátil. Entregue regulada pela nossa oficina para ação baixa e conforto imediato.",
+      "setupNote": "Regulada na oficina com encordoamento 0.10.",
+      "specs": {
+        "Corpo": "Alder",
+        "Braço": "Maple",
+        "Escala": "Maple (22 trastes)",
+        "Captadores": "3 Single Coils Alnico",
+        "Ponte": "Tremolo Vintage"
+      },
+      "images": [
+        {
+          "id": "img-001-1",
+          "url": "https://images.unsplash.com/photo-1550985616-10810253b84d?auto=format&fit=crop&w=900&q=80",
+          "alt": "Guitarra Stratocaster Sunburst vista frontal",
+          "isPrimary": true,
+          "position": 1
+        },
+        {
+          "id": "img-001-2",
+          "url": "https://images.unsplash.com/photo-1564186763535-ebb21ef5277f?auto=format&fit=crop&w=900&q=80",
+          "alt": "Detalhe do corpo e captadores da guitarra",
+          "isPrimary": false,
+          "position": 2
+        }
+      ]
+    },
+    {
+      "id": "prod-020",
+      "slug": "guitarra-stratocaster-sunburst-sss",
+      "name": "Guitarra Stratocaster Classic Sunburst",
+      "brand": "Gibson",
+      "category": "guitarras",
+      "condition": "Seminovo",
+      "inStock": true,
+      "featured": true,
+      "price": 1690.00,
+      "discountPercentage": 15,
+      "shortDescription": "Corpo em alder, escala em maple e 3 captadores single coil Alnico.",
+      "description": "Clássica configuração SSS com timbre estalado e versátil. Entregue regulada pela nossa oficina para ação baixa e conforto imediato.",
+      "setupNote": "Regulada na oficina com encordoamento 0.10.",
+      "specs": {
+        "Corpo": "Alder",
+        "Braço": "Maple",
+        "Escala": "Maple (22 trastes)",
+        "Captadores": "3 Single Coils Alnico",
+        "Ponte": "Tremolo Vintage"
+      },
+      "images": [
+        {
+          "id": "img-001-1",
+          "url": "https://images.unsplash.com/photo-1550985616-10810253b84d?auto=format&fit=crop&w=900&q=80",
+          "alt": "Guitarra Stratocaster Sunburst vista frontal",
+          "isPrimary": true,
+          "position": 1
+        },
+        {
+          "id": "img-001-2",
+          "url": "https://images.unsplash.com/photo-1564186763535-ebb21ef5277f?auto=format&fit=crop&w=900&q=80",
+          "alt": "Detalhe do corpo e captadores da guitarra",
+          "isPrimary": false,
+          "position": 2
+        }
+      ]
+    },
+    {
+      "id": "prod-002",
+      "slug": "guitarra-les-paul-standard-honeyburst",
+      "name": "Guitarra Les Paul Standard Honeyburst",
+      "brand": "Epiphone",
+      "category": "seminovos",
+      "condition": "Seminovo",
+      "inStock": true,
+      "featured": true,
+      "price": 4200.00,
+      "discountPercentage": 10,
+      "shortDescription": "Corpo em mogno com tampo em maple e par de humbuckers clássicos.",
+      "description": "Instrumento seminovo em excelente estado de conservação, revisado completamente em bancada, com sustain encorpado e elétrica limpa.",
+      "setupNote": "Revisada e blindada na oficina Ateliê da Música.",
+      "specs": {
+        "Corpo": "Mogno com tampo Maple",
+        "Braço": "Mogno colado",
+        "Captadores": "2 Humbuckers Alnico Classic",
+        "Controles": "2 Volumes, 2 Tones, Chave 3 posições"
+      },
+      "images": [
+        {
+          "id": "img-002-1",
+          "url": "https://images.unsplash.com/photo-1516924962500-2b4b3b99ea02?auto=format&fit=crop&w=900&q=80",
+          "alt": "Guitarra Les Paul Honeyburst",
+          "isPrimary": true,
+          "position": 1
+        }
+      ]
+    },
+    {
+      "id": "prod-003",
+      "slug": "violao-folk-eletroacustico-aco",
+      "name": "Violão Folk Eletroacústico Cutaway",
+      "brand": "Takamine",
+      "category": "violoes-aco",
+      "condition": "Novo",
+      "inStock": true,
+      "featured": true,
+      "price": 2890.00,
+      "discountPercentage": 0,
+      "shortDescription": "Tampo em spruce, pré-amplificador com afinador embutido e excelente projeção.",
+      "description": "Ideal para apresentações ao vivo e gravações, oferecendo equilíbrio entre graves cheios e agudos definidos.",
+      "setupNote": "Ação das cordas ajustada para tocabilidade macia.",
+      "specs": {
+        "Tampo": "Spruce",
+        "Laterais e Fundo": "Mogno",
+        "Captação": "Pré-amp ativo com afinador",
+        "Cordas": "Aço 0.11"
+      },
+      "images": [
+        {
+          "id": "img-003-1",
+          "url": "https://images.unsplash.com/photo-1510915361894-db8b60106cb1?auto=format&fit=crop&w=900&q=80",
+          "alt": "Violão Folk Eletroacústico",
+          "isPrimary": true,
+          "position": 1
+        }
+      ]
+    },
+    {
+      "id": "prod-004",
+      "slug": "violao-classico-nylon-flat",
+      "name": "Violão Clássico Eletroacústico Nylon",
+      "brand": "Yamaha",
+      "category": "violoes-nylon",
+      "condition": "Novo",
+      "inStock": true,
+      "featured": false,
+      "price": 2150.00,
+      "discountPercentage": 0,
+      "shortDescription": "Braço confortável e timbre quente para música brasileira e fingerstyle.",
+      "description": "Construção precisa com ótima estabilidade de afinação e captação natural para plugar direto em linha ou amplificador.",
+      "specs": {
+        "Tampo": "Spruce",
+        "Escala": "Rosewood",
+        "Captação": "Ativa com EQ 3 bandas",
+        "Cordas": "Nylon tensão média"
+      },
+      "images": [
+        {
+          "id": "img-004-1",
+          "url": "https://images.unsplash.com/photo-1525201548942-d8732f6617a0?auto=format&fit=crop&w=900&q=80",
+          "alt": "Violão Clássico Nylon",
+          "isPrimary": true,
+          "position": 1
+        }
+      ]
+    },
+    {
+      "id": "prod-005",
+      "slug": "contrabaixo-jazz-bass-4-cordas",
+      "name": "Contrabaixo Jazz Bass 4 Cordas",
+      "brand": "Squier",
+      "category": "baixos",
+      "condition": "Novo",
+      "inStock": true,
+      "featured": true,
+      "price": 2490.00,
+      "discountPercentage": 12,
+      "shortDescription": "Braço fino perfil C e dois captadores single-coil com punch clássico.",
+      "description": "Timbre versátil que vai do slap estalado ao grave encorpado para groove e rock. Totalmente regulado antes da entrega.",
+      "setupNote": "Oitavas e tensor ajustados na oficina.",
+      "specs": {
+        "Corpo": "Poplar",
+        "Braço": "Maple (perfil C)",
+        "Captadores": "2 Single-Coil Jazz Bass",
+        "Cordas": "4 cordas (.045-.105)"
+      },
+      "images": [
+        {
+          "id": "img-005-1",
+          "url": "https://images.unsplash.com/photo-1619558041249-0523903712e1?auto=format&fit=crop&w=900&q=80",
+          "alt": "Contrabaixo Jazz Bass 4 cordas",
+          "isPrimary": true,
+          "position": 1
+        }
+      ]
+    }
+  ]
+}
